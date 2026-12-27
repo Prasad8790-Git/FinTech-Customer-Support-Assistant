@@ -1,0 +1,67 @@
+[
+  {
+    "question": "What is the foreclosure charge if a personal loan is closed before 24 months?",
+    "source": "sample_5.pdf",
+    "expected": [
+      "3%",
+      "outstanding principal",
+      "24 months"
+    ]
+  },
+  {
+    "question": "How long does FinTech Customer Support Assistant take to reverse a failed UPI transaction?",
+    "source": "sample_2.pdf",
+    "expected": [
+      "T+2",
+      "business days"
+    ]
+  },
+  {
+    "question": "What is the daily UPI transfer limit?",
+    "source": "sample_2.pdf",
+    "expected": [
+      "1,00,000",
+      "20"
+    ]
+  },
+  {
+    "question": "What is the minimum CIBIL score for a personal loan?",
+    "source": "sample_5.pdf",
+    "expected": [
+      "720"
+    ]
+  },
+  {
+    "question": "How much interest does a senior citizen get on a one-year fixed deposit?",
+    "source": "sample_1.pdf",
+    "expected": [
+      "8.00%"
+    ]
+  },
+  {
+    "question": "Does the Neo credit card provide airport lounge access?",
+    "source": "sample_3.pdf",
+    "expected": [
+      "No complimentary",
+      "lounge access"
+    ]
+  },
+  {
+    "question": "What is the KYC video verification operating schedule?",
+    "source": "sample_6.pdf",
+    "expected": [
+      "Monday",
+      "Saturday",
+      "9:00 AM",
+      "8:00 PM"
+    ]
+  },
+  {
+    "question": "Is there a minimum balance requirement for a FinTech Customer Support Assistant savings account?",
+    "source": "sample_4.pdf",
+    "expected": [
+      "zero-balance",
+      "no Minimum Average Balance"
+    ]
+  }
+]
