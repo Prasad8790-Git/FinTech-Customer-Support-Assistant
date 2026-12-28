@@ -3,6 +3,19 @@
 A document-grounded customer support assistant built with **Retrieval-Augmented Generation (RAG)**. It searches a knowledge base of six supplied financial policy PDFs, retrieves relevant passages with semantic vector search, and either presents the source passages or uses an LLM to draft an answer grounded in those passages.
 
 > **Project status:** Assignment prototype. The project is not connected to real customer accounts, banking systems, or payment rails. Do not enter personal, account, card, password, or other sensitive information.
+>
+> ## 🚀 Live Demo
+
+Try the FinTech Customer Support Assistant:
+
+Explanation URL : https://drive.google.com/drive/folders/11KLDFE_dTGFfiStwSGjMCPiUHNOQ46IB?usp=sharing
+
+[Open Live Application](https://fintech-customer-support-assistant.onrender.com)
+
+## 📌 Project Overview
+
+A FinTech Customer Support Assistant built using
+Python, Streamlit, and Retrieval-Augmented Generation (RAG).
 
 ## Key features
 
